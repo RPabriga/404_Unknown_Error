@@ -1,0 +1,31 @@
+{
+  "works": [
+    {
+      "id": 2,
+      "author": "Jay",
+      "title": "MUNDANE",
+      "genre": "Paranormal",
+      "format": "Short story",
+      "featured": false,
+      "sold": 20
+    }
+  ],
+  "merch_items": [],
+  "receipts": [
+    "'Book of us' (Work #1)",
+    "30 x Printed copy - 'BOOK OF WORM'",
+    "'MUNDANE' (Work #2)",
+    "20 x Printed copy - 'BOOK OF WORM'",
+    "Mug for Work #1",
+    "20 x Digital copy - 'MUNDANE'"
+  ],
+  "author_earnings": {
+    "Jay": 10327.5
+  },
+  "revenue": {
+    "publishing": 550.0,
+    "merch_setup": 300.0,
+    "commission": 1147.5,
+    "shipping": 0.0
+  }
+}
