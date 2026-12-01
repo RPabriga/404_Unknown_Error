@@ -4,9 +4,6 @@ A desktop marketplace for horror authors and readers, built with **Python, PyQt6
 
 Authors publish creepypasta, horror, paranormal, and psychological stories and sell merchandise for them. Readers buy digital copies, printed copies, or merch. Every payment, receipt, and earning is saved in a local SQLite database.
 
-**Team:** 404:Unknown (Louie Jay Cinco and Reece Patrick Pabriga)
-**Course:** CS 26 – Software Development Fundamentals, Exam 3
-
 ---
 
 ## Features
