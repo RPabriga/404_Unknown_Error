@@ -1,7 +1,5 @@
 # 404_Unknown_Error
 
-# CreepyPasta Hub
-
 A desktop marketplace for horror authors and readers, built with **Python, PyQt6, and SQLite** using object-oriented programming.
 
 Authors publish creepypasta, horror, paranormal, and psychological stories and sell merchandise for them. Readers buy digital copies, printed copies, or merch. Every payment, receipt, and earning is saved in a local SQLite database.
