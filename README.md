@@ -194,7 +194,3 @@ python -m unittest tests.test_gui_smoke -v   # only the 8 GUI smoke tests
 - Built for a single user on one computer
 
 ---
-
-## Documentation
-
-Full technical documentation (class design, database schema, CRUD operations, GUI integration, and test results) is in `CS26_Exam3_Cinco_Pabriga.md`.
