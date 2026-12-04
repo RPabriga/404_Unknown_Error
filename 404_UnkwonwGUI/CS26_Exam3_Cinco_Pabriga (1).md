@@ -21,7 +21,7 @@ x`# CreepyPasta Hub – Technical Documentation
 
 Independent authors of creepypasta, horror, paranormal, and psychological stories have no simple way to earn from their work or to sell related items such as shirts, mugs, and posters. A platform owner who runs such a marketplace must also keep track of the money that comes in: publishing fees, merchandise set-up fees, sales commissions, and shipping. Doing this on paper or in a spreadsheet easily leads to calculation mistakes (especially with discounts and free-shipping rules), lost records, and authors editing things that do not belong to them.
 
-**CreepyPasta Hub** solves this with a desktop application. Authors publish works and set up merchandise, readers buy digital copies, printed copies, or merchandise, and every transaction is saved in an SQLite database. The business rules are the same as in our earlier console version (Exam 2). In this version we organized them into classes (OOP), saved the data in a real database instead of a text file, and replaced the typed menu with a PyQt6 graphical interface.
+**404:Unknown** solves this with a desktop application. Authors publish works and set up merchandise, readers buy digital copies, printed copies, or merchandise, and every transaction is saved in an SQLite database. The business rules are the same as in our earlier console version (Exam 2). In this version we organized them into classes (OOP), saved the data in a real database instead of a text file, and replaced the typed menu with a PyQt6 graphical interface.
 
 ### 2.2 Intended Users
 
