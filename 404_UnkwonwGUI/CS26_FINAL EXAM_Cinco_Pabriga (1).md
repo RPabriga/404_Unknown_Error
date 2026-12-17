@@ -963,6 +963,9 @@ The manual tests and the automated tests check the same business numbers (for ex
 - **Genre and format lists are enforced in Python only**, not by a `CHECK` in SQL.
 - **GUI tests are limited.** The automated GUI tests call the slots directly with fake dialogs; they do not simulate mouse clicks or test the real payment dialog, so those parts were tested by hand.
 - **Single user.** We did not consider or test several people using the same database file at the same time.
+- **Stock Limits.** There is a limitation to the stocks.
+- **User Buying Error.** Users can buy multiple items.
+- **No duplications.** Author cannot duplicate his own works.
 - **Additional implementation limitations.** Some minor issues remain in the current implementation. The payment dialog uses the same error message for zero, negative, and excessively large payment amounts. Partial payments are not saved when a transaction is cancelled, requiring the user to start the payment process again. The purchasing service also relies on the product information passed by the GUI instead of rechecking the merchandise price in the database. Lastly, the bulk-discount rates and quantity thresholds are defined directly in the `Order` class rather than in `config.py`, making future changes less convenient.
 
 ### 9.3 Planned Enhancements (Not Implemented)
