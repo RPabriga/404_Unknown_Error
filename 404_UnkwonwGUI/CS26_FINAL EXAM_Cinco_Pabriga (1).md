@@ -1,4 +1,4 @@
-x`# CreepyPasta Hub – Technical Documentation
+x`# 404:Unknown (Creepypasta Hub) – Technical Documentation
 ## CS 26 Exam 3: Object-Oriented Programming, SQLite, and PyQt6 Desktop Application
 
 ## 1. Project Information
